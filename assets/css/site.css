@@ -470,3 +470,51 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
   .gal .shot2 { flex: 0 0 78%; scroll-snap-align: center; }
 }
 .factline { color: var(--gold-l); font-size: 14px; letter-spacing: .01em; margin: 8px 0 0; }
+
+/* ============================================================
+   Polish layer — refined surfaces, unified phone frames
+   ============================================================ */
+body { font-size: 16.5px; line-height: 1.8; }
+h1, h2, h3, .display { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+.sec-head h2, .game-head h2 { letter-spacing: -0.012em; }
+.sec-head { margin-bottom: clamp(26px, 3.4vw, 42px); }
+.sec-head p { max-width: 62ch; }
+.game-sec { padding-top: clamp(52px, 6vw, 92px); padding-bottom: clamp(52px, 6vw, 92px); }
+
+/* one surface for every card */
+.game-box, .also-card, .card, .test-card, .hub-card {
+  border: 1px solid var(--line-soft);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 18px 44px rgba(0, 0, 0, 0.28);
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.hub-card:hover, .also-card:hover {
+  border-color: rgba(224, 185, 100, 0.32);
+  transform: translateY(-3px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 28px 64px rgba(0, 0, 0, 0.42);
+}
+
+/* one frame for every app screen: hero and gallery match exactly */
+.game-hero .hero-shot img,
+.shot2 .phone2 {
+  border-radius: 30px;
+  border: 1px solid rgba(224, 185, 100, 0.26);
+  background: linear-gradient(180deg, #16111f, #0a0813);
+  padding: 10px;
+  box-shadow: 0 26px 62px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+.game-hero .hero-shot img { max-width: 276px; }
+.shot2 .phone2 img { border-radius: 22px; }
+.shot2 figcaption { color: #c3c2d2; font-size: 14px; }
+.gal { gap: clamp(18px, 2.6vw, 30px); }
+
+/* gold button, softer sheen */
+.test-cta { box-shadow: 0 14px 30px rgba(224, 185, 100, 0.22); transition: filter 0.2s ease, transform 0.2s ease; }
+.test-cta:hover { filter: brightness(1.06); transform: translateY(-1px); }
+
+@media (max-width: 760px) {
+  body { font-size: 16px; line-height: 1.78; }
+  .game-sec { padding-top: 44px; padding-bottom: 44px; }
+  .sec-head h2 { font-size: clamp(26px, 7vw, 34px); }
+}
