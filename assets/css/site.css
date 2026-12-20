@@ -812,3 +812,6 @@ html{overflow-x:hidden}
 .fchips a, .chip{ color:#4A423B; }
 .eyebrow, .gf span, .game-facts .f span{ color:#7A5C22; }
 .stat b, .fstats b{color:#9C4E63}
+
+/* salawat gallery: the Play screenshots are 9:16, so the frames match them */
+body[data-app="salawat"] .shots .phone{aspect-ratio:9/16}
