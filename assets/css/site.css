@@ -815,3 +815,14 @@ html{overflow-x:hidden}
 
 /* salawat screenshots are 9:16, so every phone frame on the page matches them */
 body[data-app="salawat"] .phone{aspect-ratio:9/16}
+
+/* video section */
+.phone.video { aspect-ratio: 9 / 16; width: min(290px, 72vw); background: #0b0f0c; }
+.phone.video video, .phone.video .vposter { width: 100%; height: 100%; object-fit: cover; border-radius: 26px; display: block; background: #0b0f0c; border: 0; padding: 0; }
+.phone.video .vposter { position: relative; cursor: pointer; overflow: hidden; }
+.phone.video .vposter[hidden], .phone.video video[hidden] { display: none; }
+.phone.video .vposter img { width: 100%; height: 100%; object-fit: cover; border-radius: 26px; display: block; }
+.phone.video .vplay { position: absolute; inset: 0; display: grid; place-items: center; }
+.phone.video .vplay::before { content: ""; position: absolute; width: 70px; height: 70px; border-radius: 50%; background: rgba(255, 253, 249, 0.94); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32); }
+.phone.video .vplay svg { position: relative; color: #1d1608; margin-left: 3px; }
+#video .split { align-items: center; }
