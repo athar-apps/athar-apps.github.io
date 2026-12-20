@@ -125,7 +125,7 @@ html[lang="en"] .hero h2 { font-family: "Manrope", sans-serif; font-weight: 500;
 .btn small { display: block; font-size: 11px; font-weight: 500; opacity: 0.75; line-height: 1.2; }
 .btn b { display: block; font-size: 16px; line-height: 1.2; }
 .btn .txt { text-align: start; }
-.hero-note { margin-top: 18px; font-size: 13.5px; color: #7f8f81; }
+.hero-note { margin-top: 18px; font-size: 13.5px; color: #5A5148; }
 
 /* phone */
 .phone-stage { position: relative; display: flex; justify-content: center; }
@@ -172,7 +172,7 @@ html[lang="en"] .card h3 { font-family: "Manrope", sans-serif; font-size: 17.5px
 .bullets li { display: flex; gap: 12px; align-items: flex-start; color: var(--text); font-size: 16px; }
 .bullets li::before { content: ""; flex: 0 0 auto; width: 18px; height: 18px; margin-top: 7px; border-radius: 50%; border: 1px solid var(--gold); background: radial-gradient(circle, var(--gold) 0 3px, transparent 3.5px); }
 .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; }
-.chip { font-size: 13.5px; color: #dccfae; border: 1px solid var(--line); background: rgba(214, 178, 94, 0.06); border-radius: 999px; padding: 6px 14px; white-space: nowrap; }
+.chip { font-size: 13.5px; color: #4A423B; border: 1px solid var(--line); background: rgba(214, 178, 94, 0.06); border-radius: 999px; padding: 6px 14px; white-space: nowrap; }
 
 /* gallery */
 .shots { scroll-padding-inline-start: 2px; display: flex; gap: 20px; overflow-x: auto; padding: 8px 4px 26px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
@@ -204,7 +204,7 @@ html[lang="en"] .card h3 { font-family: "Manrope", sans-serif; font-size: 17.5px
 .play-soon .txt { text-align: start; }
 .play-soon b { display: block; font-size: 17px; line-height: 1.25; }
 .play-soon small { display: block; font-size: 12px; color: var(--muted); }
-.pkg { margin-top: 16px; font-size: 12.5px; color: #6f8072; direction: ltr; }
+.pkg { margin-top: 16px; font-size: 12.5px; color: #5A5148; direction: ltr; }
 
 /* also */
 .also { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
@@ -217,7 +217,7 @@ html[lang="en"] .card h3 { font-family: "Manrope", sans-serif; font-size: 17.5px
 .also-card span.txt2 > span { font-size: 14px; color: var(--muted); display: block; line-height: 1.6; }
 .also-card { align-items: center; }
 
-footer { border-top: 1px solid rgba(214, 178, 94, 0.12); padding: 34px 0 46px; color: #7d8d7f; font-size: 13.5px; }
+footer { border-top: 1px solid rgba(214, 178, 94, 0.12); padding: 34px 0 46px; color: #5A5148; font-size: 13.5px; }
 .foot-in { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center; }
 footer a { color: var(--muted); text-decoration: none; }
 footer a:hover { color: var(--gold-l); }
@@ -272,7 +272,7 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 .online-item .oi { flex: 0 0 auto; width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: rgba(224, 185, 100, 0.10); border: 1px solid var(--line); }
 .online-item .oi svg { width: 20px; height: 20px; fill: none; stroke: var(--gold-l); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .online-item b { display: block; color: var(--cream); font-size: 16.5px; font-weight: 700; line-height: 1.55; margin-bottom: 4px; }
-.online-item p { margin: 0; color: #b9b8c8; font-size: 15.5px; line-height: 1.8; }
+.online-item p { margin: 0; color: #4A423B; font-size: 15.5px; line-height: 1.8; }
 .online-note { margin: 18px 0 0; color: var(--gold); font-size: 14px; }
 
 /* why ours */
@@ -284,7 +284,7 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 .why-item .ck { flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--gold-l), var(--gold)); }
 .why-item .ck svg { width: 15px; height: 15px; fill: none; stroke: #1d1608; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .why-item b { display: block; color: var(--cream); font-size: 17px; font-weight: 700; line-height: 1.55; margin-bottom: 3px; }
-.why-item p { margin: 0; color: #b9b8c8; font-size: 15.5px; line-height: 1.8; }
+.why-item p { margin: 0; color: #4A423B; font-size: 15.5px; line-height: 1.8; }
 @media (max-width: 900px) {
   .online-grid, .why-grid { grid-template-columns: 1fr; }
   .online-card, .why-card { padding: 28px 22px; }
@@ -307,7 +307,7 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 .online-card .display .bi-ar, .why-card .display .bi-ar { font-size: 0.78em; color: var(--gold-l); margin-top: 6px; }
 .online-card .lead .bi-ar, .why-card .lead .bi-ar { font-size: 0.9em; margin-top: 8px; opacity: 0.92; }
 .online-item .bi-ar, .why-item .bi-ar { font-size: 15.5px; color: var(--gold-l); font-weight: 700; margin-top: 3px; }
-.online-item p.bi-ar, .why-item p.bi-ar { color: #b9b8c8; font-weight: 400; margin-top: 5px; }
+.online-item p.bi-ar, .why-item p.bi-ar { color: #4A423B; font-weight: 400; margin-top: 5px; }
 .online-card .lead, .why-card .lead { line-height: 1.75; }
 .online-note .bi-ar { margin-top: 6px; }
 
@@ -323,13 +323,13 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 .guide-top .gn b { display: block; font-size: 21px; font-weight: 800; color: var(--cream); line-height: 1.35; }
 .guide-top .gn span { display: block; font-size: 16px; font-weight: 700; color: var(--gold-l); line-height: 1.5; }
 .guide-what { margin: 0 0 6px; color: var(--text); font-size: 16.5px; line-height: 1.8; }
-.guide-what .bi-ar { margin-top: 4px; color: #b9b8c8; }
+.guide-what .bi-ar { margin-top: 4px; color: #4A423B; }
 .guide-how { margin: 0 0 20px; color: var(--muted); font-size: 15.5px; line-height: 1.8; }
 .guide-how .bi-ar { margin-top: 4px; }
 .guide-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 28px; padding: 18px 0 2px; border-top: 1px solid var(--line-soft); }
 .gf span { display: block; font-size: 11.5px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold); margin-bottom: 5px; }
 .gf b { display: block; font-size: 15.5px; font-weight: 700; color: var(--cream); line-height: 1.55; }
-.gf i { display: block; font-style: normal; font-size: 15px; color: #b9b8c8; line-height: 1.75; margin-top: 4px; }
+.gf i { display: block; font-style: normal; font-size: 15px; color: #4A423B; line-height: 1.75; margin-top: 4px; }
 .guide-test { margin: 20px 0 0; padding: 13px 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(224, 185, 100, 0.07); font-size: 15.5px; line-height: 1.75; color: var(--cream); }
 .guide-test .bi-ar { margin-top: 4px; color: var(--gold-l); }
 .guide-tip { margin: 14px 0 0; font-size: 14.5px; color: var(--muted); line-height: 1.75; }
@@ -366,7 +366,7 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
   padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line);
   color: var(--gold-l); background: rgba(214, 178, 94, 0.08); font-family: "Manrope", sans-serif; font-weight: 700;
 }
-.hub-card .pill.soon { color: #b9b8c8; border-color: var(--line-soft); background: rgba(255, 255, 255, 0.04); }
+.hub-card .pill.soon { color: #4A423B; border-color: var(--line-soft); background: rgba(255, 255, 255, 0.04); }
 .hub-card b { font-family: "Manrope", sans-serif; font-size: 20px; font-weight: 800; color: var(--cream); line-height: 1.25; }
 .hub-card .ar { font-family: "Cairo", sans-serif; font-weight: 700; font-size: 15px; color: var(--gold-l); direction: rtl; text-align: left; margin-top: -4px; }
 .hub-card p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.7; }
@@ -389,25 +389,25 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 .game-head h2 { font-family: "Manrope", sans-serif; font-weight: 800; font-size: clamp(28px, 3.6vw, 42px); color: var(--cream); margin: 0; line-height: 1.15; }
 .game-head h2 span.ar { display: block; font-family: "Cairo", sans-serif; font-weight: 800; font-size: 0.62em; color: var(--gold-l); direction: rtl; text-align: left; margin-top: 6px; }
 .game-status { font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 13px; border-radius: 999px; border: 1px solid var(--line); color: var(--gold-l); background: rgba(214, 178, 94, 0.08); font-family: "Manrope", sans-serif; font-weight: 700; }
-.game-status.soon { color: #b9b8c8; border-color: var(--line-soft); background: rgba(255, 255, 255, 0.04); }
+.game-status.soon { color: #4A423B; border-color: var(--line-soft); background: rgba(255, 255, 255, 0.04); }
 .game-lead { color: var(--muted); font-size: 16.5px; line-height: 1.85; max-width: 62ch; margin: 12px 0 0; }
-.game-lead .ar { display: block; color: #b9b8c8; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 15.5px; margin-top: 7px; }
+.game-lead .ar { display: block; color: #4A423B; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 15.5px; margin-top: 7px; }
 .game-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 28px; }
 .game-box { border: 1px solid var(--line-soft); border-radius: 20px; padding: 22px 24px; background: rgba(255, 255, 255, 0.022); }
 .game-box h3 { font-family: "Manrope", sans-serif; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 0 0 14px; }
 .game-box ol, .game-box ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 10px; }
 .game-box li { color: var(--cream); font-size: 15.5px; line-height: 1.75; }
-.game-box li .ar { display: block; color: #b9b8c8; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 14.5px; margin-top: 3px; }
+.game-box li .ar { display: block; color: #4A423B; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 14.5px; margin-top: 3px; }
 .game-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 18px; }
 .game-facts .f { border: 1px solid var(--line-soft); border-radius: 16px; padding: 14px 16px; background: rgba(255, 255, 255, 0.02); }
 .game-facts .f b { display: block; font-family: "Manrope", sans-serif; font-size: 15px; color: var(--cream); line-height: 1.35; }
 .game-facts .f span { display: block; font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
-.game-facts .f em { display: block; font-style: normal; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; color: #b9b8c8; font-size: 13.5px; margin-top: 4px; }
+.game-facts .f em { display: block; font-style: normal; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; color: #4A423B; font-size: 13.5px; margin-top: 4px; }
 .game-why { margin-top: 18px; border: 1px solid var(--line); border-radius: 20px; padding: 22px 24px; background: linear-gradient(160deg, rgba(214, 178, 94, 0.07), rgba(255, 255, 255, 0.012)); }
 .game-why h3 { font-family: "Manrope", sans-serif; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 0 0 14px; }
 .game-why ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 9px; }
 .game-why li { color: var(--cream); font-size: 15.5px; line-height: 1.7; }
-.game-why li .ar { display: block; color: #b9b8c8; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 14.5px; margin-top: 3px; }
+.game-why li .ar { display: block; color: #4A423B; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 14.5px; margin-top: 3px; }
 .game-cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; align-items: center; }
 .game-cta-row .soon-note { color: var(--muted); font-size: 14.5px; }
 .game-cta-row .soon-note .ar { display: block; font-family: "Cairo", sans-serif; direction: rtl; text-align: left; font-size: 14px; margin-top: 3px; }
@@ -464,7 +464,7 @@ img[src*="icon-quran"] { background: linear-gradient(150deg, #10402e, #071a11); 
 .shot2 { margin: 0; }
 .shot2 .phone2 { border-radius: 30px; border: 1px solid var(--line); background: #0c0818; padding: 10px; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
 .shot2 .phone2 img { display: block; width: 100%; border-radius: 22px; }
-.shot2 figcaption { margin-top: 12px; color: #b9b8c8; font-size: 14.5px; line-height: 1.6; }
+.shot2 figcaption { margin-top: 12px; color: #4A423B; font-size: 14.5px; line-height: 1.6; }
 @media (max-width: 760px) {
   .gal { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
   .gal .shot2 { flex: 0 0 78%; scroll-snap-align: center; }
@@ -506,7 +506,7 @@ p, li { text-wrap: pretty; }
 }
 .game-hero .hero-shot img { max-width: 276px; }
 .shot2 .phone2 img { border-radius: 22px; }
-.shot2 figcaption { color: #c3c2d2; font-size: 14px; }
+.shot2 figcaption { color: #4A423B; font-size: 14px; }
 .gal { gap: clamp(18px, 2.6vw, 30px); }
 
 /* gold button, softer sheen */
@@ -575,7 +575,7 @@ body, body[data-app="quran"], body[data-app="games"], body[data-app="salawat"]{
 .hero h1{background:linear-gradient(158deg,#8E4C60 4%,#B5697E 32%,#B98C3C 70%,#8A6A2F 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero h2{color:#26221E}
 .hero p.lead{color:var(--muted)}
-.hero-note{color:#7C7268}
+.hero-note{color:#5A5148}
 .btn-gold{background:linear-gradient(135deg,#DC9FB0,#C77F94 58%,#B5697E);color:#fff;box-shadow:0 14px 30px rgba(181,105,126,.24)}
 .btn-ghost{border-color:var(--line);color:#2E2A26;background:#fff}
 .btn-ghost:hover{border-color:var(--rose);color:var(--rose-deep)}
@@ -622,14 +622,14 @@ section{padding:66px 0}
 /* download */
 .play-soon{background:linear-gradient(150deg,#FFFFFF,#FDF3EC);border-color:var(--line);color:#2A2622;box-shadow:var(--shadow)}
 .play-soon svg{fill:var(--rose-deep)}
-.pkg{color:#8A8078}
+.pkg{color:#5A5148}
 
 /* also cards */
 .also-card:hover{border-color:rgba(208,142,159,.5);box-shadow:0 22px 50px rgba(120,92,60,.16)}
 .also-card b{color:#26221E}
 .also-card span.txt2 > span{color:var(--muted)}
 .also-card img{box-shadow:0 10px 22px rgba(120,92,60,.16)}
-footer{border-top:1px solid var(--line-soft);color:#7C7268}
+footer{border-top:1px solid var(--line-soft);color:#5A5148}
 footer a{color:var(--muted)}
 footer a:hover{color:var(--rose-deep)}
 
@@ -789,3 +789,26 @@ html{overflow-x:hidden}
 #games .also-card:nth-child(odd){background:linear-gradient(180deg,#FFFFFF,#FFFCF8)}
 #games .also-card:nth-child(even){background:linear-gradient(180deg,#FFFFFF,#FBF7FF)}
 .gf span,.game-facts .f span,.game-box h3,.game-why h3,.eyebrow{color:#8A6A2F}
+
+/* ---- contrast pass: card and secondary text ----
+   Body copy inside cards and every description line uses a dark warm
+   grey-brown so it clears 4.5:1 on white and on the beige surfaces. */
+:root, body, body[data-app="quran"], body[data-app="games"], body[data-app="salawat"]{
+  --text:#332E29; --muted:#544B43;
+}
+.card p, .why-item p, .online-item p, .fcard p, .hub-card p, .game-lead,
+.game-lead .ar, .game-box li .ar, .game-why li .ar, .game-facts .f em,
+.guide-how, .guide-what .bi-ar, .gf i, .also-card span.txt2 > span,
+.shot2 figcaption, .legal p, .legal li, .privacy-card p, .test-note,
+.sec-head p, .hero p.lead, .guide-tip, .game-cta-row .soon-note,
+.online-item p.bi-ar, .why-item p.bi-ar, .hero-note, .pkg, footer, footer a,
+.hub-card .pill.soon, .game-status.soon, .fpill.soon, .stat span, .chip,
+.fchips a, .game-facts .f span, .gf span, .eyebrow{
+  color:#4A423B;
+}
+.fcard p, .card p, .why-item p, .online-item p{ font-size:15px; line-height:1.8; }
+.hero p.lead, .sec-head p{ color:#4A423B; }
+.pkg, .hero-note, footer, footer a{ color:#5A5148; }
+.fchips a, .chip{ color:#4A423B; }
+.eyebrow, .gf span, .game-facts .f span{ color:#7A5C22; }
+.stat b, .fstats b{color:#9C4E63}
