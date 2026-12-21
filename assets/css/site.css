@@ -826,3 +826,7 @@ body[data-app="salawat"] .phone{aspect-ratio:9/16}
 .phone.video .vplay::before { content: ""; position: absolute; width: 70px; height: 70px; border-radius: 50%; background: rgba(255, 253, 249, 0.94); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32); }
 .phone.video .vplay svg { position: relative; color: #1d1608; margin-left: 3px; }
 #video .split { align-items: center; }
+
+/* The glow behind a phone frame is decoration only: on mobile it painted above the
+   frame and swallowed taps on the video poster, so it must never take a click. */
+.phone-stage::before { pointer-events: none; }
