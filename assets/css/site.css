@@ -830,3 +830,33 @@ body[data-app="salawat"] .phone{aspect-ratio:9/16}
 /* The glow behind a phone frame is decoration only: on mobile it painted above the
    frame and swallowed taps on the video poster, so it must never take a click. */
 .phone-stage::before { pointer-events: none; }
+
+/* ---- Salawat promo banners (Dec 2026) ----
+   The six rose posters Zoheir designed are 9:16, so they take the same column
+   as a phone frame but sit in their own card: no inner frame, no cropping. */
+.banner-card { display: block; width: min(330px, 80vw); height: auto; border-radius: 26px;
+  box-shadow: 0 34px 76px rgba(120, 92, 60, .22), 0 0 0 1px rgba(176, 146, 108, .28); }
+.banner-card.tilt { transform: rotate(2deg); }
+.split .banner-card { width: min(300px, 74vw); }
+.banner-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; max-width: 780px; margin-inline: auto; }
+.banner-fig { margin: 0; }
+.banner-fig img { display: block; width: 100%; height: auto; border-radius: 24px;
+  box-shadow: 0 26px 60px rgba(120, 92, 60, .18), 0 0 0 1px rgba(176, 146, 108, .24); }
+.banner-fig figcaption { text-align: center; font-size: 14.5px; color: var(--muted); margin-top: 14px; }
+@media (max-width: 700px) {
+  .banner-duo { grid-template-columns: 1fr; max-width: 340px; gap: 34px; }
+  .banner-card, .split .banner-card { width: min(300px, 76vw); }
+}
+
+/* ---- FAQ ---- */
+.faq { display: grid; gap: 14px; max-width: 860px; margin-inline: auto; }
+.faq details { border: 1px solid var(--line-soft); border-radius: 16px; padding: 2px 20px;
+  background: linear-gradient(180deg, #FFFFFF, #FFFCF7); box-shadow: var(--shadow); }
+.faq summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 12px; padding: 15px 0;
+  font-family: "Cairo", sans-serif; font-weight: 700; font-size: 16.5px; color: #26221E; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; margin-inline-start: auto; color: var(--rose-deep); font-size: 22px; line-height: 1; font-weight: 700; }
+.faq details[open] summary { color: var(--rose-deep); }
+.faq details[open] summary::after { content: "\2013"; }
+.faq p { margin: 0 0 18px; color: var(--muted); font-size: 15.5px; line-height: 1.85; }
+html[lang="en"] .faq summary { font-family: "Manrope", system-ui, sans-serif; }
