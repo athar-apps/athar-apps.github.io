@@ -38,7 +38,7 @@
     <a class="brand" href="index.html">
       <b><span class="t-ar">أثر</span><span class="t-en">Athar</span></b>
     </a>
-    <nav class="nav-links"><a href="#features"><span class="t-ar">المميزات</span><span class="t-en">Features</span></a><a href="#screens"><span class="t-ar">الصور</span><span class="t-en">Screenshots</span></a><a href="#privacy"><span class="t-ar">الخصوصية</span><span class="t-en">Privacy</span></a><a href="#more"><span class="t-ar">جرّب كمان</span><span class="t-en">More apps</span></a></nav>
+    <nav class="nav-links"><a href="#features"><span class="t-ar">المميزات</span><span class="t-en">Features</span></a><a href="#video"><span class="t-ar">فيديو</span><span class="t-en">Video</span></a><a href="#screens"><span class="t-ar">الصور</span><span class="t-en">Screenshots</span></a><a href="#privacy"><span class="t-ar">الخصوصية</span><span class="t-en">Privacy</span></a><a href="#more"><span class="t-ar">جرّب كمان</span><span class="t-en">More apps</span></a></nav>
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-lang="ar" class="on">عربي</button>
       <button type="button" data-lang="en">EN</button>
@@ -74,6 +74,27 @@
     <img src="assets/img/qur-banner-new4-tafsir.jpg" width="720" height="1280" loading="lazy" alt="قرآن ورد وتلاوة: التفسير الميسر وتفسير السعدي لكل آية | Quran Tilawa: al-Muyassar and al-Saadi tafsir for every ayah">
   </div></div>
   <div class="wrap"><div class="stats"><div class="stat"><b><span class="t-ar">٣٣</span><span class="t-en">33</span></b><span><span class="t-ar">قارئًا للتلاوة</span><span class="t-en">reciters</span></span></div><div class="stat"><b><span class="t-ar">٦٠٤</span><span class="t-en">604</span></b><span><span class="t-ar">صفحة مصحف</span><span class="t-en">mushaf pages</span></span></div><div class="stat"><b><span class="t-ar">٢</span><span class="t-en">2</span></b><span><span class="t-ar">تفسير لكل آية</span><span class="t-en">tafsirs per ayah</span></span></div><div class="stat"><b><span class="t-ar">٦</span><span class="t-en">6</span></b><span><span class="t-ar">لغات للواجهة</span><span class="t-en">interface languages</span></span></div></div></div>
+</section>
+<section id="video">
+  <div class="wrap split rev">
+    <div>
+      <span class="eyebrow"><span class="t-ar">فيديو</span><span class="t-en">Video</span></span>
+      <h2 class="display"><span class="t-ar">شوف التطبيق شغال قبل ما تنزّله</span><span class="t-en">See the app working before you install</span></h2>
+      <p><span class="t-ar">دقيقة وربع توريك التطبيق من أوله لآخره: المصحف بخط المصحف وصفحاته، والوضع الليلي، والاستماع ب٣٣ قارئًا مع الترجمة الإنجليزية المسموعة، والتفسير، والورد اليومي، والتسميع.</span><span class="t-en">A minute and a quarter of the app end to end: the mushaf in mushaf pages, night mode, listening with 33 reciters and the English audio translation, tafsir, the daily wird, and recitation.</span></p>
+      <ul class="bullets"><li><span><span class="t-ar">الصوت مش بيشتغل غير لما تدوس تشغيل.</span><span class="t-en">Sound starts only when you press play.</span></span></li><li><span><span class="t-ar">مفيش تحميل للفيديو غير لما تطلبه.</span><span class="t-en">The video is not downloaded until you ask for it.</span></span></li></ul>
+    </div>
+    <div class="phone-stage">
+      <div class="phone video">
+        <button class="vposter" id="qur-poster" type="button" aria-label="تشغيل الفيديو / Play video">
+          <img src="assets/img/qur-video-poster.jpg" alt="جولة في تطبيق قرآن ورد وتلاوة" width="720" height="1280" loading="lazy">
+          <span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+        </button>
+        <video id="qur-video" controls playsinline preload="none" poster="assets/img/qur-video-poster.jpg" width="720" height="1280" hidden>
+          <source src="assets/video/quran-intro.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
 </section>
 <section id="features">
   <div class="wrap">
@@ -267,6 +288,18 @@
   var saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
   if (saved) set(saved);
+})();
+(function () {
+  var poster = document.getElementById("qur-poster");
+  var video = document.getElementById("qur-video");
+  if (!poster || !video) return;
+  poster.addEventListener("click", function () {
+    poster.hidden = true;
+    video.hidden = false;
+    var p = video.play();
+    if (p && p.catch) p.catch(function () {});
+    video.focus();
+  });
 })();
 </script>
 </body>
